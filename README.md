@@ -31,7 +31,7 @@ To set up the project locally, follow these steps:
 
 ### Prerequisites
 
-- Java JDK 8 or higher
+- Java JDK 17 or higher
 - MySQL Server
 - Maven
 - A Java IDE (e.g., IntelliJ IDEA, Eclipse)
@@ -44,7 +44,10 @@ To set up the project locally, follow these steps:
    cd F1-Ticketing
 
 2. **Set up the MySQL database**
-3. **Build the project**
-4. **Run the application**
-5. **Access the application:**
-Open your web browser and navigate to http://localhost:8080.
+3. **Set the required environment variables**
+   - `DB_PASSWORD`: MySQL password (`DB_USER` defaults to `root`)
+   - `JWT_SECRET`: random secret of at least 32 bytes used to sign login tokens, e.g. `openssl rand -base64 48`
+4. **Build the project**
+5. **Run the application**
+6. **Access the application:**
+Open your web browser and navigate to http://localhost:8081.
